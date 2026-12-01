@@ -251,6 +251,72 @@ body {
   font-size: 18px;
 }
 
+#find-us {
+  background:
+    linear-gradient(rgba(12, 18, 15, 0.72), rgba(12, 18, 15, 0.72)),
+    url("assets/background.webp") center / cover no-repeat;
+  background-attachment: scroll;
+  color: #fff;
+}
+
+.photo-side {
+  width: 75%;
+  display: flex;
+  align-items: start;
+  justify-content: left;
+}
+
+.interior-collage {
+  display: block;
+  width: 75%;
+  max-width: 790px;
+  height: auto;
+  object-fit: contain;
+}
+
+.map-preview {
+  width: min(100%, 490px);
+  display: flex;
+  justify-content: right;
+  align-items: end;
+  margin: 0 auto 24px;
+}
+
+.map-preview img {
+  display: block;
+  width: 75%;
+  height: auto;
+  max-height: 480px;
+  object-fit: contain;
+  filter: drop-shadow(10px 12px 5px rgba(0, 0, 0, 0.35));
+}
+
+.map-button {
+  position: relative;
+  min-width: 220px;
+  padding: 12px 35px;
+  border: 3px solid #6aaee2;
+  background: #a8d9ff;
+  color: #111;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.35rem;
+  cursor: pointer;
+  clip-path: polygon(0 8%, 8% 8%, 5% 50%, 8% 92%, 0 92%, 100% 92%, 92% 92%, 95% 50%, 92% 8%, 100% 8%);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.map-button:hover {
+  background: #c2e6ff;
+  transform: translateY(-3px);
+}
+
+.map-button:focus-visible,
+.close-map:focus-visible,
+.google-maps-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
 @media (max-width: 760px) {
   .hours-bar {
     font-size: 10px;
