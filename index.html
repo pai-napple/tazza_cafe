@@ -139,14 +139,12 @@
     openMapButton.addEventListener("click", openMap);
     closeMapButton.addEventListener("click", closeMap);
 
-    // Close the popup when the user clicks the dark area outside it.
     mapModal.addEventListener("click", function (event) {
       if (event.target === mapModal) {
         closeMap();
       }
     });
 
-    // Allow the Escape key to close the popup.
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && mapModal.classList.contains("show")) {
         closeMap();
