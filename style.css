@@ -278,7 +278,7 @@ body {
 }
 
 .interior-photo {
-  position: absolute;
+  position: absolute; 
   z-index: 1;
   margin: 0;
   transition: transform 0.35s ease;
