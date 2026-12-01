@@ -395,7 +395,9 @@ body {
   }
 
   .interior-photo-image::after,
-  .interior-photo-image img {
+  .interior-photo-image img,
+  .map-preview::after,
+  .map-preview img {
     transition: none;
   }
 }
@@ -408,12 +410,31 @@ body {
 }
 
 .map-preview {
+  position: relative;
   width: 100%;
   max-width: 490px;
   display: flex;
   justify-content: center;
   align-items: center;
   margin: 0 0 24px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.map-preview::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -45%;
+  width: 35%;
+  background: linear-gradient(
+    105deg,
+    transparent,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  pointer-events: none;
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
 }
 
 .map-preview img {
@@ -423,6 +444,18 @@ body {
   max-height: 480px;
   object-fit: contain;
   filter: drop-shadow(10px 12px 5px rgba(0, 0, 0, 0.35));
+  transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+.map-preview:hover img,
+.map-preview:focus-visible img {
+  transform: scale(1.08);
+  filter: drop-shadow(10px 12px 5px rgba(0, 0, 0, 0.35)) brightness(1.12);
+}
+
+.map-preview:hover::after,
+.map-preview:focus-visible::after {
+  left: 110%;
 }
 
 .map-button {
@@ -445,6 +478,7 @@ body {
 }
 
 .map-button:focus-visible,
+.map-preview:focus-visible,
 .close-map:focus-visible,
 .google-maps-link:focus-visible {
   outline: 3px solid #fff;
