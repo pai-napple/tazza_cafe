@@ -89,6 +89,70 @@
           <span>See Map</span>
         </button>
       </div>
+
+      <div class="map-modal" id="mapModal" aria-hidden="true">
+    <div class="map-popup" role="dialog" aria-modal="true" aria-labelledby="mapTitle">
+      <div class="popup-heading">
+        <div>
+          <h2 id="mapTitle">Find Tazza Cafe</h2>
+          <p>Inicial Street, Malaybalay City, Bukidnon</p>
+        </div>
+        <button class="close-map" id="closeMap" type="button" aria-label="Close map">×</button>
+      </div>
+
+      <iframe
+        title="Google Maps location for Tazza Cafe"
+        src="https://www.google.com/maps?q=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+
+      <a
+        class="google-maps-link"
+        href="https://www.google.com/maps/search/?api=1&query=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Open in Google Maps ↗</a>
+    </div>
+  </div>
+
+  <script>
+    const openMapButton = document.getElementById("openMap");
+    const closeMapButton = document.getElementById("closeMap");
+    const mapModal = document.getElementById("mapModal");
+
+    function openMap() {
+      mapModal.classList.add("show");
+      mapModal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      closeMapButton.focus();
+    }
+
+    function closeMap() {
+      mapModal.classList.remove("show");
+      mapModal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      openMapButton.focus();
+    }
+
+    openMapButton.addEventListener("click", openMap);
+    closeMapButton.addEventListener("click", closeMap);
+
+    // Close the popup when the user clicks the dark area outside it.
+    mapModal.addEventListener("click", function (event) {
+      if (event.target === mapModal) {
+        closeMap();
+      }
+    });
+
+    // Allow the Escape key to close the popup.
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && mapModal.classList.contains("show")) {
+        closeMap();
+      }
+    });
+  </script>
     </div>
   </section>
 
