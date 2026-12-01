@@ -253,38 +253,56 @@ body {
 
 #find-us {
   background:
-    linear-gradient(rgba(12, 18, 15, 0.72), rgba(12, 18, 15, 0.72)),
-    url("assets/background.webp") center / cover no-repeat;
+    url("assets/background.webp") center center / cover no-repeat fixed,
+    #101b18;
   background-attachment: scroll;
   color: #fff;
 }
 
+.find-us-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+  max-width: 1100px;
+  margin: 36px auto 0;
+  text-align: left;
+}
+
 .photo-side {
-  width: 75%;
+  width: 100%;
   display: flex;
-  align-items: start;
-  justify-content: left;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .interior-collage {
   display: block;
-  width: 75%;
-  max-width: 790px;
+  width: 100%;
+  max-width: 680px;
   height: auto;
   object-fit: contain;
 }
 
-.map-preview {
-  width: min(100%, 490px);
+.map-side {
   display: flex;
-  justify-content: right;
-  align-items: end;
-  margin: 0 auto 24px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.map-preview {
+  width: 100%;
+  max-width: 490px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 24px;
 }
 
 .map-preview img {
   display: block;
-  width: 75%;
+  width: 100%;
   height: auto;
   max-height: 480px;
   object-fit: contain;
