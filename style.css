@@ -259,6 +259,39 @@ body {
   color: #fff;
 }
 
+#find-us > p {
+  text-shadow: 0 0 8px rgba(190, 255, 170, 0.9), 0 0 18px rgba(130, 230, 105, 0.65);
+}
+
+#find-us:target > h2 {
+  transform-origin: center;
+  animation: find-us-tada 1.4s ease-in-out infinite;
+}
+
+@keyframes find-us-tada {
+  0%, 100% {
+    transform: scale3d(1, 1, 1) rotate(0);
+  }
+
+  10%, 20% {
+    transform: scale3d(0.9, 0.9, 0.9) rotate(-3deg);
+  }
+
+  30%, 50%, 70%, 90% {
+    transform: scale3d(1.1, 1.1, 1.1) rotate(3deg);
+  }
+
+  40%, 60%, 80% {
+    transform: scale3d(1.1, 1.1, 1.1) rotate(-3deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #find-us:target > h2 {
+    animation: none;
+  }
+}
+
 .find-us-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
@@ -397,7 +430,9 @@ body {
   .interior-photo-image::after,
   .interior-photo-image img,
   .map-preview::after,
-  .map-preview img {
+  .map-preview img,
+  .map-button,
+  .map-button::before {
     transition: none;
   }
 }
@@ -460,21 +495,53 @@ body {
 
 .map-button {
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
   min-width: 220px;
   padding: 12px 35px;
-  border: 3px solid #6aaee2;
-  background: #a8d9ff;
-  color: #111;
+  border: 3px solid #39ff14;
+  background: #087a3d;
+  color: #f2ffe9;
   font-family: "Times New Roman", Times, serif;
   font-size: 1.35rem;
   cursor: pointer;
   clip-path: polygon(0 8%, 8% 8%, 5% 50%, 8% 92%, 0 92%, 100% 92%, 92% 92%, 95% 50%, 92% 8%, 100% 8%);
-  transition: transform 0.25s ease, background 0.25s ease;
+  filter: drop-shadow(0 5px 0 #04512a) drop-shadow(0 10px 8px rgba(0, 0, 0, 0.4));
+  transition: transform 0.25s ease, filter 0.25s ease, color 0.25s ease;
 }
 
-.map-button:hover {
-  background: #c2e6ff;
+.map-button::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 260%;
+  height: 500%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #39ff14 0%, #7cff3e 55%, #16b84b 100%);
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.map-button:hover,
+.map-button:focus-visible {
+  color: #08200c;
   transform: translateY(-3px);
+  filter:
+    drop-shadow(0 7px 0 #064623)
+    drop-shadow(0 13px 10px rgba(0, 0, 0, 0.4))
+    drop-shadow(0 0 12px rgba(57, 255, 20, 0.55));
+}
+
+.map-button:hover::before,
+.map-button:focus-visible::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.map-button:active {
+  transform: translateY(2px);
+  filter: drop-shadow(0 2px 0 #064623) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.4));
 }
 
 .map-button:focus-visible,
