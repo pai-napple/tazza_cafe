@@ -203,10 +203,7 @@ body {
     text-shadow: 0 0 4px rgba(0, 255, 40, 0.25), 0 0 12px rgba(0, 255, 40, 0.25), 0 0 24px rgba(0, 255, 40, 0.22);
   }
 }
-<<<<<<< HEAD
 
-=======
->>>>>>> 45994878dabebcb83b52dbfecc55c54758da0fa0
 .brand-title h1 {
   position: absolute;
   top: 112px;
@@ -254,7 +251,7 @@ body {
   color: #080808;
   text-decoration: none;
   font-size: 17.55px;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: 0.2s ease, transform 0.2s ease;
 }
 
 .menu-button:hover {
@@ -280,8 +277,6 @@ body {
   font-size: 18px;
 }
 
-<<<<<<< HEAD
-=======
 .menu-button {
   display: inline-flex;
   align-items: center;
@@ -320,7 +315,7 @@ body {
   font-size: 18px;
 }
 
->>>>>>> 45994878dabebcb83b52dbfecc55c54758da0fa0
+
 .menu-section {
   position: relative;
   display: flex;
