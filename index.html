@@ -51,7 +51,7 @@
   <main class="hero">
     <section class="hero-content">
       <div class="brand-title">
-        <div class="script-title">Tazza</div>
+        <div class="script-title is-flickering">Tazza</div>
         <h1>CAFÉ</h1>
       </div>
       <p class="tagline">Feel the beat, <span class="tagline-highlight">savour the moment.</span></p>
@@ -60,10 +60,238 @@
   </main>
 
 
-  <section class="below-fold" id="menu">
-    <h2>Our Menu</h2>
-    <p>Discover your new favourite coffee and café treats.</p>
+  <section class="menu-section" id="menu">
+    <video class="menu-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+      <source src="assets/video/tazza video_4K_upscaled.mp4" type="video/mp4">
+    </video>
+    <header class="menu-heading">
+      <h2>Our Menu</h2>
+      <p>Discover your new favourite coffee and café treats.</p>
+    </header>
+
+    <nav class="menu-tabs" aria-label="Menu categories">
+      <a href="#best-sellers">Best Sellers</a>
+      <a href="#espresso-classics">Espresso Classics</a>
+      <a href="#matcha-series">Matcha Series</a>
+      <a href="#cold-creations">Cold Creations</a>
+      <a href="#snacks-meals">Snacks and Meals</a>
+    </nav>
   </section>
+
+  <section class="menu-category best-sellers" id="best-sellers">
+        <h2>Best Sellers</h2>
+        <div class="drink-grid first-drinks">
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="off-white-latte-trigger" href="#off-white-latte-window" aria-label="View Off-white latte">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/off white latte.png" alt="Off-white latte">
+              </div>
+            </a>
+          </article>
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="spanish-latte-trigger" href="#spanish-latte-window" aria-label="View Spanish latte">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/spanish latte.png" alt="Spanish latte">
+              </div>
+            </a>
+          </article>
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="tropicano-trigger" href="#tropicano-window" aria-label="View Tropicano coffee drink">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/tropicano.png" alt="Tropicano coffee drink">
+              </div>
+            </a>
+          </article>
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="cloud-matcha-trigger" href="#cloud-matcha-window" aria-label="View Cloud matcha">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/cloud matcha.png" alt="Cloud matcha">
+              </div>
+            </a>
+          </article>
+        </div>
+
+
+        <div class="drink-grid second-drinks">
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="matcha-latte-trigger" href="#matcha-latte-window" aria-label="View Matcha latte">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/matcha latte.png" alt="Matcha latte">
+              </div>
+            </a>
+          </article>
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="biscoff-latte-trigger" href="#biscoff-latte-window" aria-label="View Biscoff latte">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/biscoff latte.png" alt="Biscoff latte">
+              </div>
+            </a>
+          </article>
+          <article class="menu-drink">
+            <a class="drink-window-trigger" id="coco-blanca-trigger" href="#coco-blanca-window" aria-label="View Coco blanca">
+              <div class="drink-window-visual">
+                <img src="assets/best sellers/coco blanca.png" alt="Coco blanca">
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+  <section class="menu-category menu-list" id="espresso-classics">
+        <h2>Espresso Classics</h2>
+        <dl class="price-list">
+          <div><dt>Americano</dt><dd>135</dd></div>
+          <div><dt>Latte</dt><dd>155</dd></div>
+          <div><dt>Cappuccino</dt><dd>160</dd></div>
+          <div><dt>Cafe Mocha</dt><dd>165</dd></div>
+          <div><dt>Javachip Latte</dt><dd>165</dd></div>
+          <div><dt>Caramel Macchiato</dt><dd>165</dd></div>
+          <div><dt>Seasalt Latte</dt><dd>165</dd></div>
+          <div><dt>Brown Cinnamon</dt><dd>175</dd></div>
+          <div><dt>Salted Caramel</dt><dd>175</dd></div>
+          <div><dt>Toasted Mallows</dt><dd>175</dd></div>
+          <div><dt>Kreme Karamel</dt><dd>185</dd></div>
+        </dl>
+      </section>
+
+  <section class="menu-category menu-list" id="matcha-series">
+        <h2>Matcha Series</h2>
+        <dl class="price-list">
+          <div><dt>Dirty Matcha</dt><dd>175</dd></div>
+          <div><dt>Strawberry Matcha</dt><dd>185</dd></div>
+        </dl>
+      </section>
+
+  <section class="menu-category menu-list" id="cold-creations">
+        <h2>Cold Creations</h2>
+        <dl class="price-list">
+          <div><dt>Blueberry Milk</dt><dd>165</dd></div>
+          <div><dt>Blueberry Yakult</dt><dd>155</dd></div>
+          <div><dt>Choco Java Chip</dt><dd>185</dd></div>
+          <div><dt>Lemon Yakult</dt><dd>165</dd></div>
+          <div><dt>Strawberry Milk</dt><dd>165</dd></div>
+          <div><dt>Strawberry Yakult</dt><dd>165</dd></div>
+          <div><dt>Passion Glow</dt><dd>145</dd></div>
+          <div class="featured-menu-item"><dt>Honey Lemon Tea</dt><dd>145</dd><span class="featured-menu-star" role="img" aria-label="Featured">★</span></div>
+          <div class="featured-menu-item"><dt>Peachcomber</dt><dd>165</dd><span class="featured-menu-star" role="img" aria-label="Featured">★</span></div>
+        </dl>
+      </section>
+
+  <section class="menu-category menu-list" id="snacks-meals">
+        <h2>Snacks and Meals</h2>
+        <dl class="price-list">
+          <div class="featured-menu-item"><dt>Nachos</dt><dd>185</dd><span class="featured-menu-star" role="img" aria-label="Featured">★</span></div>
+          <div><dt>Soft Taco</dt><dd>90</dd></div>
+          <div><dt>Sandwich</dt><dd>165</dd></div>
+          <div class="featured-menu-item"><dt>Tapa Rice Topping</dt><dd>150</dd><span class="featured-menu-star" role="img" aria-label="Featured">★</span></div>
+          <div><dt>Katsu Curry Rice Topping</dt><dd>165</dd></div>
+          <div class="featured-menu-item"><dt>Chicken a la King</dt><dd>165</dd><span class="featured-menu-star" role="img" aria-label="Featured">★</span></div>
+        </dl>
+        <dl class="price-list upsizes">
+          <div><dt>Upsize</dt><dd>60</dd></div>
+          <div><dt>Extra Syrup</dt><dd>30</dd></div>
+          <div><dt>Oatmilk</dt><dd>40</dd></div>
+        </dl>
+      </section>
+
+  <div class="drink-window" id="off-white-latte-window" role="dialog" aria-modal="true" aria-labelledby="off-white-latte-title">
+    <a class="drink-window-backdrop" href="#off-white-latte-trigger" aria-label="Close Off-white latte window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#off-white-latte-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/off white latte.png" alt="Off-white latte">
+      <div class="drink-window-info">
+        <h2 id="off-white-latte-title">Off-white latte</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="spanish-latte-window" role="dialog" aria-modal="true" aria-labelledby="spanish-latte-title">
+    <a class="drink-window-backdrop" href="#spanish-latte-trigger" aria-label="Close Spanish latte window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#spanish-latte-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/spanish latte.png" alt="Spanish latte">
+      <div class="drink-window-info">
+        <h2 id="spanish-latte-title">Spanish latte</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="tropicano-window" role="dialog" aria-modal="true" aria-labelledby="tropicano-title">
+    <a class="drink-window-backdrop" href="#tropicano-trigger" aria-label="Close Tropicano window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#tropicano-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/tropicano.png" alt="Tropicano coffee drink">
+      <div class="drink-window-info">
+        <h2 id="tropicano-title">Tropicano</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="cloud-matcha-window" role="dialog" aria-modal="true" aria-labelledby="cloud-matcha-title">
+    <a class="drink-window-backdrop" href="#cloud-matcha-trigger" aria-label="Close Cloud matcha window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#cloud-matcha-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/cloud matcha.png" alt="Cloud matcha">
+      <div class="drink-window-info">
+        <h2 id="cloud-matcha-title">Cloud matcha</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱175</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="matcha-latte-window" role="dialog" aria-modal="true" aria-labelledby="matcha-latte-title">
+    <a class="drink-window-backdrop" href="#matcha-latte-trigger" aria-label="Close Matcha latte window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#matcha-latte-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/matcha latte.png" alt="Matcha latte">
+      <div class="drink-window-info">
+        <h2 id="matcha-latte-title">Matcha latte</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="biscoff-latte-window" role="dialog" aria-modal="true" aria-labelledby="biscoff-latte-title">
+    <a class="drink-window-backdrop" href="#biscoff-latte-trigger" aria-label="Close Biscoff latte window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#biscoff-latte-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/biscoff latte.png" alt="Biscoff latte">
+      <div class="drink-window-info">
+        <h2 id="biscoff-latte-title">Biscoff latte</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱195</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+  <div class="drink-window" id="coco-blanca-window" role="dialog" aria-modal="true" aria-labelledby="coco-blanca-title">
+    <a class="drink-window-backdrop" href="#coco-blanca-trigger" aria-label="Close Coco blanca window"></a>
+    <div class="drink-window-panel">
+      <a class="drink-window-close" href="#coco-blanca-trigger" aria-label="Close">×</a>
+      <img src="assets/best sellers/coco blanca.png" alt="Coco blanca">
+      <div class="drink-window-info">
+        <h2 id="coco-blanca-title">Coco blanca</h2>
+        <dl class="drink-window-details">
+          <div><dt>Price</dt><dd>₱175</dd></div>
+          <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
 
   <section class="below-fold" id="find-us">
     <h2>Find Us</h2>
@@ -117,40 +345,6 @@
     </div>
   </div>
 
-  <script>
-    const openMapButton = document.getElementById("openMap");
-    const closeMapButton = document.getElementById("closeMap");
-    const mapModal = document.getElementById("mapModal");
-
-    function openMap() {
-      mapModal.classList.add("show");
-      mapModal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("modal-open");
-      closeMapButton.focus();
-    }
-
-    function closeMap() {
-      mapModal.classList.remove("show");
-      mapModal.setAttribute("aria-hidden", "true");
-      document.body.classList.remove("modal-open");
-      openMapButton.focus();
-    }
-
-    openMapButton.addEventListener("click", openMap);
-    closeMapButton.addEventListener("click", closeMap);
-
-    mapModal.addEventListener("click", function (event) {
-      if (event.target === mapModal) {
-        closeMap();
-      }
-    });
-
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && mapModal.classList.contains("show")) {
-        closeMap();
-      }
-    });
-  </script>
     </div>
   </section>
 
@@ -172,5 +366,24 @@
       <p>Designed and Developed by: TimShaZam</p>
     </div>
   </footer>
+  <script>
+    const scriptTitle = document.querySelector(".script-title");
+    const homeLogo = document.querySelector(".brand");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    scriptTitle.addEventListener("animationend", function () {
+      scriptTitle.classList.remove("is-flickering");
+    });
+
+    homeLogo.addEventListener("click", function () {
+      if (reducedMotion.matches) {
+        return;
+      }
+
+      scriptTitle.classList.remove("is-flickering");
+      void scriptTitle.offsetWidth;
+      scriptTitle.classList.add("is-flickering");
+    });
+  </script>
 </body>
 </html>
