@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tazza Café</title>
   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
   <div class="navbox">
@@ -59,7 +60,16 @@
     </section>
   </main>
 
+   <section class="menu-section" id="menu">
+    <video class="menu-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+      <source src="assets/video/tazza video_4K_upscaled.mp4" type="video/mp4">
+    </video>
+    <header class="menu-heading">
+      <h2>Our Menu</h2>
+      <p>Discover your new favourite coffee and café treats.</p>
+    </header>
 
+<<<<<<< HEAD
   <section class="menu-section" id="menu">
     <video class="menu-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
       <source src="assets/video/tazza video_4K_upscaled.mp4" type="video/mp4">
@@ -69,6 +79,8 @@
       <p>Discover your new favourite coffee and café treats.</p>
     </header>
 
+=======
+>>>>>>> 45994878dabebcb83b52dbfecc55c54758da0fa0
     <nav class="menu-tabs" aria-label="Menu categories">
       <a href="#best-sellers">Best Sellers</a>
       <a href="#espresso-classics">Espresso Classics</a>
@@ -298,16 +310,44 @@
     <p>Inicial Street, Malaybalay City, Bukidnon</p>
 
     <div class="find-us-grid">
-      <section class="photo-side" aria-label="Cafe interior and amenities">
-        <img
-          class="interior-collage"
-          src="assets/interior-collage.webp"
-          alt="Tazza Cafe interior, board and card games, and books"
-        >
+      <section class="photo-side" aria-label="Cafe interior photos">
+        <figure class="interior-photo interior-photo--vibe">
+          <div class="interior-photo-image">
+            <img
+              src="assets/vibe.jpg"
+              alt="Warmly lit Tazza Cafe interior and dining area"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Cafe Vibe</figcaption>
+        </figure>
+
+        <figure class="interior-photo interior-photo--games">
+          <div class="interior-photo-image">
+            <img
+              src="assets/board-and-card-games.jpg"
+              alt="Board games, books, and artwork inside Tazza Cafe"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Board and Card Games</figcaption>
+        </figure>
+
+        <figure class="interior-photo interior-photo--books">
+          <div class="interior-photo-image">
+            <img
+              src="assets/books.jpg"
+              alt="Books and a cozy reading corner at Tazza Cafe"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Books and Reading</figcaption>
+        </figure>
+
       </section>
 
       <div class="map-side">
-        <div class="map-preview">
+        <div class="map-preview" tabindex="0" aria-label="Scrollable map preview">
           <img
             src="assets/map.webp"
             alt="Map showing Tazza Cafe in Malaybalay City"
@@ -350,7 +390,50 @@
 
   <section class="below-fold" id="contact">
     <h2>Contact Us</h2>
-    <p>Add your contact details and social media links here.</p>
+    <p>Follow us and message us on our official social media pages.</p>
+
+    <div class="contact-socials">
+      <a
+        class="social-link social-link--facebook"
+        href="https://www.facebook.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit Tazza Café on Facebook"
+      >
+        <i class="fa-brands fa-facebook"></i>
+        <span>Facebook</span>
+      </a>
+
+      <a
+        class="social-link social-link--instagram"
+        href="https://www.instagram.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit Tazza Café on Instagram"
+      >
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+      </a>
+
+       <a
+        class="social-link social-link--email"
+        href="https://workspace.google.com/intl/en-US/gmail/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Tazza Café on Email"
+      >
+        <i class="fa-regular fa-envelope"></i>
+        <span>Email</span>
+      </a>
+
+      <a
+        class="social-link social-link--phone"
+        href="tel:09753485458"
+        aria-label="Call Tazza Café at 09753485458">
+        <i class="fa-sharp fa-solid fa-phone-flip"></i>
+        <span>Phone</span>
+      </a>
+    </div>
   </section>
 
   <footer>
