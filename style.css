@@ -636,6 +636,102 @@ body {
   text-underline-offset: 4px;
 }
 
+#contact {
+  background:
+    url("assets/background.webp") center center / cover no-repeat fixed,
+    #101b18;
+  background-attachment: scroll;
+  color: #fff;
+}
+
+#contact > p {
+  text-shadow: 0 0 8px rgba(190, 255, 170, 0.9), 0 0 18px rgba(130, 230, 105, 0.65);
+}
+
+.contact-socials {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: clamp(32px, 6vw, 80px);
+  max-width: 1100px;
+  margin: 56px auto 12px;
+}
+
+.social-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-decoration: none;
+  color: #83d94d;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-link i {
+  font-size: clamp(110px, 16vw, 190px);
+  line-height: 1;
+  color: #83d94d;
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+  transition: transform 0.3s ease, color 0.3s ease, filter 0.3s ease;
+}
+
+.social-link span {
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+  color: #f4eee8;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  transform: translateY(-6px);
+}
+
+/* Facebook Iconic Blue Hover */
+.social-link--facebook:hover i,
+.social-link--facebook:focus-visible i {
+  color: #1877f2;
+  transform: scale(1.06);
+  filter: drop-shadow(0 10px 22px rgba(24, 119, 242, 0.55));
+}
+
+.social-link--facebook:hover span,
+.social-link--facebook:focus-visible span {
+  color: #1877f2;
+}
+
+/* Instagram Iconic Gradient Hover */
+.social-link--instagram:hover i,
+.social-link--instagram:focus-visible i {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  transform: scale(1.06);
+  filter: drop-shadow(0 10px 22px rgba(214, 36, 159, 0.55));
+}
+
+.social-link--instagram:hover span,
+.social-link--instagram:focus-visible span {
+  color: #fd5949;
+}
+
+.social-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 8px;
+  border-radius: 12px;
+}
+
 @media (max-width: 760px) {
   .find-us-grid {
     grid-template-columns: minmax(0, 1fr);
