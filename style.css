@@ -689,7 +689,6 @@ body {
   transform: translateY(-6px);
 }
 
-/* Facebook Iconic Blue Hover */
 .social-link--facebook:hover i,
 .social-link--facebook:focus-visible i {
   color: #1877f2;
@@ -702,7 +701,6 @@ body {
   color: #1877f2;
 }
 
-/* Instagram Iconic Gradient Hover */
 .social-link--instagram:hover i,
 .social-link--instagram:focus-visible i {
   background: radial-gradient(
