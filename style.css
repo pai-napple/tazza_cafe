@@ -1403,6 +1403,30 @@ body {
   color: #fd5949;
 }
 
+.social-link--email:hover i,
+.social-link--email:focus-visible i {
+  color: #ea4335;
+  transform: scale(1.06);
+  filter: drop-shadow(0 10px 22px rgba(234, 67, 53, 0.55));
+}
+
+.social-link--email:hover span,
+.social-link--email:focus-visible span {
+  color: #ea4335;
+}
+
+.social-link--phone:hover i,
+.social-link--phone:focus-visible i {
+  color: #fff;
+  transform: scale(1.06);
+  filter: drop-shadow(0 10px 22px rgba(255, 255, 255, 0.55));
+}
+
+.social-link--phone:hover span,
+.social-link--phone:focus-visible span {
+  color: #fff;
+}
+
 .social-link:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 8px;
