@@ -203,10 +203,6 @@ body {
     text-shadow: 0 0 4px rgba(0, 255, 40, 0.25), 0 0 12px rgba(0, 255, 40, 0.25), 0 0 24px rgba(0, 255, 40, 0.22);
   }
 }
-<<<<<<< HEAD
-
-=======
->>>>>>> 45994878dabebcb83b52dbfecc55c54758da0fa0
 .brand-title h1 {
   position: absolute;
   top: 112px;
@@ -280,8 +276,6 @@ body {
   font-size: 18px;
 }
 
-<<<<<<< HEAD
-=======
 .menu-button {
   display: inline-flex;
   align-items: center;
@@ -320,7 +314,6 @@ body {
   font-size: 18px;
 }
 
->>>>>>> 45994878dabebcb83b52dbfecc55c54758da0fa0
 .menu-section {
   position: relative;
   display: flex;
@@ -932,9 +925,16 @@ body {
 
 #find-us {
   background:
-    url("assets/background.webp") center center / cover no-repeat fixed,
-    #101b18;
-  background-attachment: scroll;
+    radial-gradient(
+      ellipse at center,
+      rgba(31, 148, 43, 0.28) 0%,
+      rgba(63, 48, 39, 0.32) 30%,
+      rgba(43, 21, 12, 0.56) 58%,
+      rgba(20, 14, 14, 0.72) 82%,
+      rgba(32, 32, 32, 0.82) 100%
+    ) center / 100% 100% no-repeat,
+    url("assets/background.webp") center center / cover no-repeat;
+  background-attachment: fixed, fixed;
   color: #fff;
 }
 
@@ -1317,9 +1317,16 @@ body {
 
 #contact {
   background:
-    url("assets/background.webp") center center / cover no-repeat fixed,
-    #101b18;
-  background-attachment: scroll;
+    radial-gradient(
+      ellipse at center,
+      rgba(31, 148, 43, 0.28) 0%,
+      rgba(63, 48, 39, 0.32) 30%,
+      rgba(43, 21, 12, 0.56) 58%,
+      rgba(20, 14, 14, 0.72) 82%,
+      rgba(32, 32, 32, 0.82) 100%
+    ) center / 100% 100% no-repeat,
+    url("assets/background.webp") center center / cover no-repeat;
+  background-attachment: fixed, fixed;
   color: #fff;
 }
 
@@ -1431,6 +1438,45 @@ body {
   outline: 3px solid #fff;
   outline-offset: 8px;
   border-radius: 12px;
+}
+
+#find-us,
+#contact,
+footer {
+  position: relative;
+  isolation: isolate;
+  animation: menu-background-drift 70s ease-in-out infinite alternate;
+}
+
+#find-us::after,
+#contact::after,
+footer::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.32'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  content: "";
+  opacity: 0.5;
+  pointer-events: none;
+  filter: grayscale(1) brightness(1.8);
+  mix-blend-mode: screen;
+  animation: menu-noise-shift 0.6s steps(4) infinite;
+}
+
+footer {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(31, 148, 43, 0.28) 0%,
+      rgba(63, 48, 39, 0.32) 30%,
+      rgba(43, 21, 12, 0.56) 58%,
+      rgba(20, 14, 14, 0.72) 82%,
+      rgba(32, 32, 32, 0.82) 100%
+    ) center / 100% 100% no-repeat,
+    url("assets/background.webp") center center / cover no-repeat;
+  background-attachment: fixed, fixed;
+  color: #fff;
 }
 
 @media (max-width: 760px) {
