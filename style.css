@@ -203,7 +203,6 @@ body {
     text-shadow: 0 0 4px rgba(0, 255, 40, 0.25), 0 0 12px rgba(0, 255, 40, 0.25), 0 0 24px rgba(0, 255, 40, 0.22);
   }
 }
-
 .brand-title h1 {
   position: absolute;
   top: 112px;
@@ -251,7 +250,7 @@ body {
   color: #080808;
   text-decoration: none;
   font-size: 17.55px;
-  transition: 0.2s ease, transform 0.2s ease;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .menu-button:hover {
@@ -314,7 +313,6 @@ body {
 .below-fold p {
   font-size: 18px;
 }
-
 
 .menu-section {
   position: relative;
@@ -1396,30 +1394,6 @@ body {
 .social-link--instagram:hover span,
 .social-link--instagram:focus-visible span {
   color: #fd5949;
-}
-
-.social-link--email:hover i,
-.social-link--email:focus-visible i {
-  color: #ea4335;
-  transform: scale(1.06);
-  filter: drop-shadow(0 10px 22px rgba(234, 67, 53, 0.55));
-}
-
-.social-link--email:hover span,
-.social-link--email:focus-visible span {
-  color: #ea4335;
-}
-
-.social-link--phone:hover i,
-.social-link--phone:focus-visible i {
-  color: #fff;
-  transform: scale(1.06);
-  filter: drop-shadow(0 10px 22px rgba(255, 255, 255, 0.55));
-}
-
-.social-link--phone:hover span,
-.social-link--phone:focus-visible span {
-  color: #fff;
 }
 
 .social-link:focus-visible {

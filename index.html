@@ -69,15 +69,6 @@
       <p>Discover your new favourite coffee and café treats.</p>
     </header>
 
-  <section class="menu-section" id="menu">
-    <video class="menu-background-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
-      <source src="assets/video/tazza video_4K_upscaled.mp4" type="video/mp4">
-    </video>
-    <header class="menu-heading">
-      <h2>Our Menu</h2>
-      <p>Discover your new favourite coffee and café treats.</p>
-    </header>
-
     <nav class="menu-tabs" aria-label="Menu categories">
       <a href="#best-sellers">Best Sellers</a>
       <a href="#espresso-classics">Espresso Classics</a>
@@ -387,6 +378,40 @@
     </div>
   </div>
 
+  <script>
+    const openMapButton = document.getElementById("openMap");
+    const closeMapButton = document.getElementById("closeMap");
+    const mapModal = document.getElementById("mapModal");
+
+    function openMap() {
+      mapModal.classList.add("show");
+      mapModal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      closeMapButton.focus();
+    }
+
+    function closeMap() {
+      mapModal.classList.remove("show");
+      mapModal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      openMapButton.focus();
+    }
+
+    openMapButton.addEventListener("click", openMap);
+    closeMapButton.addEventListener("click", closeMap);
+
+    mapModal.addEventListener("click", function (event) {
+      if (event.target === mapModal) {
+        closeMap();
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && mapModal.classList.contains("show")) {
+        closeMap();
+      }
+    });
+  </script>
     </div>
   </section>
 
@@ -449,24 +474,6 @@
       <p>Designed and Developed by: TimShaZam</p>
     </div>
   </footer>
-  <script>
-    const scriptTitle = document.querySelector(".script-title");
-    const homeLogo = document.querySelector(".brand");
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    scriptTitle.addEventListener("animationend", function () {
-      scriptTitle.classList.remove("is-flickering");
-    });
-
-    homeLogo.addEventListener("click", function () {
-      if (reducedMotion.matches) {
-        return;
-      }
-
-      scriptTitle.classList.remove("is-flickering");
-      void scriptTitle.offsetWidth;
-      scriptTitle.classList.add("is-flickering");
-    });
-  </script>
+  
 </body>
 </html>
