@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tazza Café</title>
+  <link rel="icon" type="image/png" href="assets/Tazza logo.png">
   <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -50,6 +51,7 @@
   </div>
 
   <main class="hero">
+    <div class="hero-noise" aria-hidden="true"></div>
     <section class="hero-content">
       <div class="brand-title">
         <div class="script-title is-flickering">Tazza</div>
@@ -80,6 +82,8 @@
 
   <section class="menu-category best-sellers" id="best-sellers">
         <h2>Best Sellers</h2>
+        <p class="best-seller-swipe-hint">Swipe to move →</p>
+        <div class="best-seller-carousel">
         <div class="drink-grid first-drinks">
           <article class="menu-drink">
             <a class="drink-window-trigger" id="off-white-latte-trigger" href="#off-white-latte-window" aria-label="View Off-white latte">
@@ -110,8 +114,6 @@
             </a>
           </article>
         </div>
-
-
         <div class="drink-grid second-drinks">
           <article class="menu-drink">
             <a class="drink-window-trigger" id="matcha-latte-trigger" href="#matcha-latte-window" aria-label="View Matcha latte">
@@ -134,6 +136,7 @@
               </div>
             </a>
           </article>
+        </div>
         </div>
       </section>
 
@@ -200,98 +203,98 @@
       </section>
 
   <div class="drink-window" id="off-white-latte-window" role="dialog" aria-modal="true" aria-labelledby="off-white-latte-title">
-    <a class="drink-window-backdrop" href="#off-white-latte-trigger" aria-label="Close Off-white latte window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Off-white latte window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#off-white-latte-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/off white latte.png" alt="Off-white latte">
       <div class="drink-window-info">
         <h2 id="off-white-latte-title">Off-white latte</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Price</dt><dd>165</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="spanish-latte-window" role="dialog" aria-modal="true" aria-labelledby="spanish-latte-title">
-    <a class="drink-window-backdrop" href="#spanish-latte-trigger" aria-label="Close Spanish latte window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Spanish latte window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#spanish-latte-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/spanish latte.png" alt="Spanish latte">
       <div class="drink-window-info">
         <h2 id="spanish-latte-title">Spanish latte</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Price</dt><dd>165</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="tropicano-window" role="dialog" aria-modal="true" aria-labelledby="tropicano-title">
-    <a class="drink-window-backdrop" href="#tropicano-trigger" aria-label="Close Tropicano window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Tropicano window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#tropicano-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/tropicano.png" alt="Tropicano coffee drink">
       <div class="drink-window-info">
         <h2 id="tropicano-title">Tropicano</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Price</dt><dd>165</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="cloud-matcha-window" role="dialog" aria-modal="true" aria-labelledby="cloud-matcha-title">
-    <a class="drink-window-backdrop" href="#cloud-matcha-trigger" aria-label="Close Cloud matcha window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Cloud matcha window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#cloud-matcha-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/cloud matcha.png" alt="Cloud matcha">
       <div class="drink-window-info">
         <h2 id="cloud-matcha-title">Cloud matcha</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱175</dd></div>
+          <div><dt>Price</dt><dd>175</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="matcha-latte-window" role="dialog" aria-modal="true" aria-labelledby="matcha-latte-title">
-    <a class="drink-window-backdrop" href="#matcha-latte-trigger" aria-label="Close Matcha latte window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Matcha latte window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#matcha-latte-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/matcha latte.png" alt="Matcha latte">
       <div class="drink-window-info">
         <h2 id="matcha-latte-title">Matcha latte</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱165</dd></div>
+          <div><dt>Price</dt><dd>165</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="biscoff-latte-window" role="dialog" aria-modal="true" aria-labelledby="biscoff-latte-title">
-    <a class="drink-window-backdrop" href="#biscoff-latte-trigger" aria-label="Close Biscoff latte window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Biscoff latte window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#biscoff-latte-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/biscoff latte.png" alt="Biscoff latte">
       <div class="drink-window-info">
         <h2 id="biscoff-latte-title">Biscoff latte</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱195</dd></div>
+          <div><dt>Price</dt><dd>195</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
     </div>
   </div>
   <div class="drink-window" id="coco-blanca-window" role="dialog" aria-modal="true" aria-labelledby="coco-blanca-title">
-    <a class="drink-window-backdrop" href="#coco-blanca-trigger" aria-label="Close Coco blanca window"></a>
+    <a class="drink-window-backdrop" href="#best-sellers" aria-label="Close Coco blanca window"></a>
     <div class="drink-window-panel">
-      <a class="drink-window-close" href="#coco-blanca-trigger" aria-label="Close">×</a>
+      <a class="drink-window-close" href="#best-sellers" aria-label="Close">×</a>
       <img src="assets/best sellers/coco blanca.png" alt="Coco blanca">
       <div class="drink-window-info">
         <h2 id="coco-blanca-title">Coco blanca</h2>
         <dl class="drink-window-details">
-          <div><dt>Price</dt><dd>₱175</dd></div>
+          <div><dt>Price</dt><dd>175</dd></div>
           <div><dt>Sizes</dt><dd>[Add sizes]</dd></div>
         </dl>
       </div>
@@ -340,43 +343,49 @@
       </section>
 
       <div class="map-side">
-        <div class="map-preview" tabindex="0" aria-label="Scrollable map preview">
+        <button
+          type="button"
+          class="map-preview"
+          id="openMap"
+          aria-label="Open Tazza Cafe map"
+        >
           <img
             src="assets/map.webp"
-            alt="Map showing Tazza Cafe in Malaybalay City"
+            alt=""
           >
-        </div>
-        <button class="map-button" id="openMap" type="button">
-          <span>See Map</span>
         </button>
       </div>
 
-      <div class="map-modal" id="mapModal" aria-hidden="true">
-    <div class="map-popup" role="dialog" aria-modal="true" aria-labelledby="mapTitle">
-      <div class="popup-heading">
-        <div>
-          <h2 id="mapTitle">Find Tazza Cafe</h2>
-          <p>Magsaysay Street, Malaybalay City, Bukidnon</p>
+      <dialog class="map-modal" id="mapModal" aria-labelledby="mapTitle">
+    <div class="map-popup">
+      <div class="map-popup-content">
+        <div class="popup-heading">
+          <div>
+            <h2 id="mapTitle">Find Tazza Cafe</h2>
+            <p>Magsaysay Street, Malaybalay City, Bukidnon</p>
+          </div>
         </div>
-        <button class="close-map" id="closeMap" type="button" aria-label="Close map">×</button>
+
+        <iframe
+          title="Google Maps location for Tazza Cafe"
+          src="https://www.google.com/maps?q=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+
+        <a
+          class="google-maps-link"
+          href="https://www.google.com/maps/search/?api=1&query=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Open in Google Maps ↗</a>
       </div>
-
-      <iframe
-        title="Google Maps location for Tazza Cafe"
-        src="https://www.google.com/maps?q=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon&output=embed"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        allowfullscreen>
-      </iframe>
-
-      <a
-        class="google-maps-link"
-        href="https://www.google.com/maps/search/?api=1&query=Tazza%20Cafe%2C%20Inicial%20Street%2C%20Malaybalay%20City%2C%20Bukidnon"
-        target="_blank"
-        rel="noopener noreferrer"
-      >Open in Google Maps ↗</a>
+      <form class="map-close-form" method="dialog">
+        <button class="close-map" id="closeMap" type="submit" aria-label="Close map">×</button>
+      </form>
     </div>
-  </div>
+  </dialog>
 
   <script>
     const openMapButton = document.getElementById("openMap");
@@ -384,33 +393,40 @@
     const mapModal = document.getElementById("mapModal");
 
     function openMap() {
-      mapModal.classList.add("show");
-      mapModal.setAttribute("aria-hidden", "false");
+      if (!mapModal.open) {
+        mapModal.showModal();
+      }
       document.body.classList.add("modal-open");
       closeMapButton.focus();
     }
 
-    function closeMap() {
-      mapModal.classList.remove("show");
-      mapModal.setAttribute("aria-hidden", "true");
+    mapModal.addEventListener("close", function () {
       document.body.classList.remove("modal-open");
       openMapButton.focus();
-    }
+    });
 
     openMapButton.addEventListener("click", openMap);
-    closeMapButton.addEventListener("click", closeMap);
 
-    mapModal.addEventListener("click", function (event) {
-      if (event.target === mapModal) {
-        closeMap();
+    const findUsLink = document.querySelector('.main-nav a[href="#find-us"]');
+    const findUsHeading = document.querySelector("#find-us > h2");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    findUsLink.addEventListener("click", function () {
+      if (reducedMotion.matches) {
+        return;
+      }
+
+      findUsHeading.classList.remove("is-animating");
+      void findUsHeading.offsetWidth;
+      findUsHeading.classList.add("is-animating");
+    });
+
+    findUsHeading.addEventListener("animationend", function (event) {
+      if (event.animationName === "find-us-tada") {
+        findUsHeading.classList.remove("is-animating");
       }
     });
 
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && mapModal.classList.contains("show")) {
-        closeMap();
-      }
-    });
   </script>
     </div>
   </section>
@@ -428,7 +444,6 @@
         aria-label="Visit Tazza Café on Facebook"
       >
         <i class="fa-brands fa-facebook"></i>
-        <span>Facebook</span>
       </a>
 
       <a
@@ -438,7 +453,6 @@
         rel="noopener noreferrer"
         aria-label="Visit Tazza Café on Instagram">
         <i class="fa-brands fa-instagram"></i>
-        <span>Instagram</span>
       </a>
 
        <a
@@ -448,7 +462,6 @@
         rel="noopener noreferrer"
         aria-label="Contact Tazza Café on Email">
         <i class="fa-regular fa-envelope"></i>
-        <span>Email</span>
       </a>
 
       <a
@@ -456,7 +469,6 @@
         href="tel:09753485458"
         aria-label="Call Tazza Café at 09753485458">
         <i class="fa-sharp fa-solid fa-phone-flip"></i>
-        <span>Phone</span>
       </a>
     </div>
   </section>
